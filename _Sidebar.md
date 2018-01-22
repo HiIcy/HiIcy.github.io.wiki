@@ -1,3 +1,3 @@
 # HiIcy's collection
  *    Media
-       * movie
+       * [movie](https://github.com/HiIcy/HiIcy.github.io/wiki/Movie-Series)
