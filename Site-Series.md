@@ -5,3 +5,4 @@
 * [虫部落](http://search.chongbuluo.com/)
 * [cnbtkitty](http://cnbtkitty.com/)
 * [鸠摩搜书](https://www.jiumodiary.com/)
+* [portable.app](https://portableapps.com/)
