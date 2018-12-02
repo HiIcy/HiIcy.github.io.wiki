@@ -1,0 +1,5 @@
+* [简书](https://www.jianshu.com/u/b8eeac90d04b)
+* [issue](https://github.com/HiIcy/HiIcy.github.io/issues)
+* [Instapaper](https://www.instapaper.com/u)
+* [码云](https://gitee.com/redldw2/codes)
+* [CSDN](https://i.csdn.net/#/uc/favorite-list)
