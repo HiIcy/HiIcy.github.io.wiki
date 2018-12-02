@@ -5,3 +5,4 @@
 * ### [Site-Series](https://github.com/HiIcy/HiIcy.github.io/wiki/Site-Series)
 * ### [Pictures-Series](https://github.com/HiIcy/HiIcy.github.io/wiki/Pictures-Series)
 * ### [Shopping-Series](https://github.com/HiIcy/HiIcy.github.io/wiki/Shopping-Series)
+* ### [Note Read-Series](https://github.com/HiIcy/HiIcy.github.io/wiki/Note-Read-Series)
