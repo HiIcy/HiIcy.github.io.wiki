@@ -4,3 +4,5 @@
 * [一个免费下载论文的网站](https://search.ehn3.com/)
 * [微信转存rss](https://werss.app/?)
 * [幕布](https://mubu.com/list)
+* [脑图](https://coggle.it/)
+* [凹脑图](https://aonaotu.com/home)
